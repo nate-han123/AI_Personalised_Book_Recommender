@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Environment variables (even though we're not using API keys now, good practice)
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Data files
+data/*.json
+uploads/
+*.jpg
+*.png
+*.jpeg
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model cache (sentence-transformers downloads models here)
+.cache/
+models/

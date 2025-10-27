@@ -1,0 +1,21 @@
+# Web Framework
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# AI/ML - Running Locally (100% Free!)
+sentence-transformers>=2.2.0   # For embeddings (book similarity)
+easyocr>=1.7.0                 # For extracting text from images
+torch>=2.0.0                   # Required by sentence-transformers
+torchvision>=0.15.0            # Required by sentence-transformers
+
+# Data Processing
+requests>=2.31.0               # For calling Google Books API
+numpy>=1.24.0                  # Math operations
+scikit-learn>=1.3.0            # Cosine similarity calculations
+
+# Image Processing
+Pillow>=10.0.0                 # Image handling
+
+# Utilities
+python-dotenv>=1.0.0           # Configuration management
+
